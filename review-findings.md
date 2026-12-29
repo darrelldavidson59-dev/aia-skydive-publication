@@ -1,6 +1,6 @@
 # Review findings
 
-**Decision · HOLD public release.** Private drafts may be reviewed here. No public release or visibility change is approved.
+**Release decision · Director-approved publication with disclosed limitations (December 28, 2026).** The original independent reviews recommended HOLD. The Director subsequently authorized publication of the bounded case studies, findings and three cropped excerpts, accepting the outstanding limitations. This does not reverse or represent an independent video verdict.
 
 ## Review scope
 
@@ -25,7 +25,7 @@ The source workbooks and Word recommendations were inspected and recorded arithm
 1. Resolve or disclose source and quantity gaps. Preserve the original evidence privately.
 2. Keep requirements, sampled observations, recorded calculations, reported outcomes and unknowns distinct. Do not infer full monitor compliance, completed reopening, OBS stop or absence of a purchase from sampled frames.
 3. Recreate visuals and record new narration. Check all final frames, audio, captions, links and metadata for private information.
-4. Obtain Director approval before public release. Two exercises do not establish general speed or reliability.
+4. The Director authorized this bounded release on December 28, 2026. Two exercises do not establish general speed or reliability.
 
 ## Second review — private video script and excerpts
 
@@ -37,7 +37,7 @@ The source workbooks and Word recommendations were inspected and recorded arithm
 - Label the grocery totals as provisional estimates. Disclose the unverified Target egg and chicken link resolution and the variable chicken weight.
 - Distinguish sampled Chrome and Excel help requests from the closeout report that the human operator moved the windows. The OBS stop and 9:04 timing are reported in the closeout. Sampling cannot establish every action, the stop, or the absence of purchases.
 - The reported hotel quotes were Wyndham $247, Avanti International $263 and DoubleTree $289. The Wyndham source link remains unverified. Two displayed component sums were $1 above the quoted totals. All nine individual nightly rates were unavailable.
-- Before release, review recreated graphics, narration, captions and metadata for personal information, resolve or disclose source gaps, and obtain Director approval. No public release is approved.
+- Before release, review recreated graphics, narration, captions and metadata for personal information, resolve or disclose source gaps, and obtain Director approval. The text-only review did not authorize release; the Director subsequently approved publication with the limitations disclosed.
 
 ### Coach reconciliation
 
