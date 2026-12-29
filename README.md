@@ -31,14 +31,14 @@ A separate Gemini reviewer examined a sanitized evidence packet and independentl
 
 **HOLD — the following gates remain open before public release.**
 
-- [ ] Resolve or clearly disclose product quantity and source-link gaps, including the peanut-butter listing conflict, variable chicken weight and unresolved hotel property/quote association.
-- [ ] Confirm source provenance where possible and label historical prices and quotes, assumptions, missing nightly rates and reconciliation adjustments; do not present them as current prices or completed purchases/bookings.
-- [ ] Reconcile the final text with the evidence and independent review. Preserve the distinction between verified calculations, sampled observations, reported outcomes and unknowns.
-- [ ] Keep private evidence links, raw footage, original audio, workbooks and account details outside the repository. Prefer recreated graphics for public materials. Check any proposed excerpt frame by frame, including transitions, captions and metadata, and review final narration for privacy.
-- [ ] Obtain final independent evidence/privacy review and explicit Director approval for the intended public materials and repository visibility.
+- [x] Clearly disclose product quantity and source-link gaps, including the peanut-butter listing conflict, variable chicken weight and unresolved hotel property/quote association.
+- [x] Label historical prices and quotes, assumptions, missing nightly rates and reconciliation adjustments. Source-provenance gaps are disclosed, not represented as resolved; no current prices or completed purchases/bookings are claimed.
+- [x] Reconcile the text with the documented evidence and independent text-only review. Preserve the distinction between verified calculations, sampled observations, reported outcomes and unknowns.
+- [ ] Director privacy clearance for the three cropped clips is recorded. Independent frame-by-frame and metadata review remains unavailable; the Director must accept this limitation for release. No raw footage, original audio, private evidence links or workbooks are included.
+- [ ] Obtain explicit final Director approval for the intended public materials and repository visibility, with outstanding evidence/privacy limitations disclosed.
 
 No license or public release is authorized in this draft.
 
 ## Supporting excerpts
 
-The [Video index](videos/README.md) lists three approximately 2–3-second cropped, silent excerpts: SD-014 (fictional inventory worksheet), SD-015 (peanut-butter listing and price), and SD-016 (hotel comparison worksheet). The excerpts illustrate selected moments only; they are not complete sessions or evidence of full-session compliance. Original recordings remain in the private archive. The Director has cleared the three cropped clips for publication on privacy grounds; an independent clip verdict has not been obtained. Binary upload and final repository release approval remain pending.
+The [Video index](videos/README.md) lists three approximately 2–3-second cropped, silent excerpts: SD-014 (fictional inventory worksheet), SD-015 (peanut-butter listing and price), and SD-016 (hotel comparison worksheet). The excerpts illustrate selected moments only; they are not complete sessions or evidence of full-session compliance. Original recordings remain in the private archive. The Director has cleared the three cropped clips for publication on privacy grounds; an independent clip verdict has not been obtained. All three excerpts are committed; their filenames and GitHub-displayed sizes match the private archive. This is not a byte-for-byte or frame-by-frame verification. Final repository release approval remains pending.
